@@ -1,0 +1,291 @@
+dispense_id,mission_id,mission_date,location,deployment_type,batch_id,drug_sku,drug_name,category,expiration_date,days_to_expiry_at_dispense,qty_dispensed,stockout_shortfall_units
+DSP-00001,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,73,83,0
+DSP-00002,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,127,39,0
+DSP-00003,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0058,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-02-08,19,54,0
+DSP-00004,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,184,19,0
+DSP-00005,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0108,SKU-05,Metformin 500mg Tab,Maintenance,2026-02-16,27,23,0
+DSP-00006,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0085,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-02-03,14,32,0
+DSP-00007,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0046,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-01-24,4,18,0
+DSP-00008,MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,BCH-0031,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-01,40,11,0
+DSP-00009,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,63,43,0
+DSP-00010,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,117,31,0
+DSP-00011,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0058,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-02-08,9,37,0
+DSP-00012,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,174,9,0
+DSP-00013,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0108,SKU-05,Metformin 500mg Tab,Maintenance,2026-02-16,17,10,0
+DSP-00014,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0085,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-02-03,4,16,0
+DSP-00015,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-03-12,41,9,0
+DSP-00016,MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0031,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-01,30,6,0
+DSP-00017,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,53,39,0
+DSP-00018,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,107,17,0
+DSP-00019,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0050,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-02-19,10,24,0
+DSP-00020,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,164,11,0
+DSP-00021,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0108,SKU-05,Metformin 500mg Tab,Maintenance,2026-02-16,7,13,0
+DSP-00022,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0117,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-02-16,7,15,0
+DSP-00023,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-03-12,31,6,0
+DSP-00024,MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0031,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-01,20,4,0
+DSP-00025,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,43,305,0
+DSP-00026,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,97,138,0
+DSP-00027,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,125,192,0
+DSP-00028,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,154,94,0
+DSP-00029,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,69,110,0
+DSP-00030,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,71,117,0
+DSP-00031,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-03-12,21,57,0
+DSP-00032,MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,BCH-0031,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-01,10,36,0
+DSP-00033,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,33,80,0
+DSP-00034,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,87,48,0
+DSP-00035,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,115,61,0
+DSP-00036,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,144,23,0
+DSP-00037,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,59,27,0
+DSP-00038,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,61,31,0
+DSP-00039,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-03-12,11,20,0
+DSP-00040,MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,BCH-0103,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-19,18,12,0
+DSP-00041,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,23,46,0
+DSP-00042,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,77,28,0
+DSP-00043,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,105,35,0
+DSP-00044,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,134,10,0
+DSP-00045,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,49,12,0
+DSP-00046,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,51,17,0
+DSP-00047,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-03-12,1,11,0
+DSP-00048,MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,BCH-0103,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-03-19,8,7,0
+DSP-00049,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,13,50,0
+DSP-00050,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,67,31,0
+DSP-00051,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,95,39,0
+DSP-00052,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,124,12,0
+DSP-00053,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,39,14,0
+DSP-00054,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,41,19,0
+DSP-00055,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0110,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-04-25,35,11,0
+DSP-00056,MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0071,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-04-29,39,7,0
+DSP-00057,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-04-03,3,167,0
+DSP-00058,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,57,119,0
+DSP-00059,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,85,144,0
+DSP-00060,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,114,50,0
+DSP-00061,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,29,58,0
+DSP-00062,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,31,64,0
+DSP-00063,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0110,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-04-25,25,32,0
+DSP-00064,MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,BCH-0071,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-04-29,29,20,0
+DSP-00065,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,70,116,0
+DSP-00066,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,47,61,0
+DSP-00067,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,75,80,0
+DSP-00068,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,104,42,0
+DSP-00069,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,19,49,0
+DSP-00070,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,21,44,0
+DSP-00071,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0110,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-04-25,15,24,0
+DSP-00072,MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,BCH-0071,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-04-29,19,15,0
+DSP-00073,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,60,61,0
+DSP-00074,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,37,34,0
+DSP-00075,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,65,44,0
+DSP-00076,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,94,21,0
+DSP-00077,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2026-04-29,9,24,0
+DSP-00078,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,11,23,0
+DSP-00079,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0110,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-04-25,5,12,0
+DSP-00080,MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,BCH-0071,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-04-29,9,8,0
+DSP-00081,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,50,53,0
+DSP-00082,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,27,19,0
+DSP-00083,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,55,29,0
+DSP-00084,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,84,16,0
+DSP-00085,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2026-06-17,48,18,0
+DSP-00086,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-05-01,1,20,0
+DSP-00087,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0006,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-05-11,11,10,0
+DSP-00088,MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0063,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-05-09,9,6,0
+DSP-00089,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,40,137,0
+DSP-00090,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,17,106,0
+DSP-00091,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,45,125,0
+DSP-00092,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,74,37,0
+DSP-00093,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2026-06-17,38,43,0
+DSP-00094,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0045,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-06-16,37,52,0
+DSP-00095,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0006,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-05-11,1,23,0
+DSP-00096,MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,56,14,0
+DSP-00097,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,30,79,0
+DSP-00098,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-05-27,7,68,0
+DSP-00099,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,35,79,0
+DSP-00100,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,64,27,0
+DSP-00101,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2026-06-17,28,31,0
+DSP-00102,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0045,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-06-16,27,30,0
+DSP-00103,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0062,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-06-24,35,18,0
+DSP-00104,MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,46,11,0
+DSP-00105,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,20,37,0
+DSP-00106,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,78,33,0
+DSP-00107,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,25,37,0
+DSP-00108,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,54,10,0
+DSP-00109,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2026-06-17,18,12,0
+DSP-00110,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0045,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-06-16,17,14,0
+DSP-00111,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0062,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-06-24,25,8,0
+DSP-00112,MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,36,5,0
+DSP-00113,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-19,10,57,0
+DSP-00114,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,68,28,0
+DSP-00115,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,15,38,0
+DSP-00116,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,44,18,0
+DSP-00117,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2026-06-17,8,21,0
+DSP-00118,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0045,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-06-16,7,22,0
+DSP-00119,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0062,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-06-24,15,11,0
+DSP-00120,MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,26,7,0
+DSP-00121,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0080,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-06-25,6,127,0
+DSP-00122,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,58,119,0
+DSP-00123,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-06-24,5,93,42
+DSP-00124,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0034,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-07-27,38,42,0
+DSP-00125,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,34,39,0
+DSP-00126,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,58,46,0
+DSP-00127,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,58,49,0
+DSP-00128,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0062,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-06-24,5,29,0
+DSP-00129,MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,16,18,0
+DSP-00130,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0088,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-08-04,36,61,0
+DSP-00131,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,48,36,0
+DSP-00132,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0034,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-07-27,28,46,0
+DSP-00133,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,24,13,0
+DSP-00134,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,48,16,0
+DSP-00135,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,48,23,0
+DSP-00136,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0094,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-07-24,25,12,0
+DSP-00137,MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-05,6,8,0
+DSP-00138,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0088,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-08-04,26,68,0
+DSP-00139,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,38,30,0
+DSP-00140,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0034,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-07-27,18,42,0
+DSP-00141,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,14,16,0
+DSP-00142,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,38,18,0
+DSP-00143,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,38,26,0
+DSP-00144,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0094,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-07-24,15,14,0
+DSP-00145,MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,BCH-0079,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-14,5,9,0
+DSP-00146,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0088,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-08-04,16,50,0
+DSP-00147,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,28,17,0
+DSP-00148,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0034,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-07-27,8,27,0
+DSP-00149,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2026-07-23,4,12,0
+DSP-00150,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,28,14,0
+DSP-00151,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,28,19,0
+DSP-00152,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0094,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-07-24,5,8,0
+DSP-00153,MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0119,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-07-23,4,5,0
+DSP-00154,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0088,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-08-04,6,170,0
+DSP-00155,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,18,99,0
+DSP-00156,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0018,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-08-22,24,127,0
+DSP-00157,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2026-09-11,44,48,0
+DSP-00158,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,18,56,0
+DSP-00159,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,18,65,0
+DSP-00160,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0014,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-09-03,36,32,0
+DSP-00161,MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,71,20,0
+DSP-00162,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,57,82,0
+DSP-00163,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-16,8,40,0
+DSP-00164,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0018,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-08-22,14,55,0
+DSP-00165,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2026-09-11,34,22,0
+DSP-00166,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-16,8,25,0
+DSP-00167,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-08-16,8,31,0
+DSP-00168,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0014,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-09-03,26,16,0
+DSP-00169,MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,61,10,0
+DSP-00170,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,47,87,0
+DSP-00171,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0017,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-08-19,1,41,0
+DSP-00172,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0018,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-08-22,4,56,0
+DSP-00173,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2026-09-11,24,30,0
+DSP-00174,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0004,SKU-05,Metformin 500mg Tab,Maintenance,2026-08-24,6,35,0
+DSP-00175,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0061,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-09-26,39,33,0
+DSP-00176,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0014,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-09-03,16,17,0
+DSP-00177,MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,51,11,0
+DSP-00178,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,37,63,0
+DSP-00179,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0025,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-09-01,4,29,0
+DSP-00180,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0082,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-09-20,23,40,0
+DSP-00181,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2026-09-11,14,16,0
+DSP-00182,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0044,SKU-05,Metformin 500mg Tab,Maintenance,2026-09-14,17,18,0
+DSP-00183,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0061,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-09-26,29,24,0
+DSP-00184,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0014,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-09-03,6,12,0
+DSP-00185,MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,41,8,0
+DSP-00186,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,27,193,0
+DSP-00187,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0001,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-09-14,7,121,0
+DSP-00188,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0082,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-09-20,13,151,0
+DSP-00189,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2026-09-11,4,53,0
+DSP-00190,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0044,SKU-05,Metformin 500mg Tab,Maintenance,2026-09-14,7,62,0
+DSP-00191,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0061,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-09-26,19,74,0
+DSP-00192,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-10-23,46,42,0
+DSP-00193,MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,31,26,0
+DSP-00194,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,17,81,0
+DSP-00195,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0097,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-09-28,11,39,0
+DSP-00196,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0082,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-09-20,3,54,0
+DSP-00197,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0027,SKU-04,Losartan 50mg Tab,Maintenance,2026-10-07,20,21,0
+DSP-00198,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0052,SKU-05,Metformin 500mg Tab,Maintenance,2026-09-18,1,24,0
+DSP-00199,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0061,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-09-26,9,31,0
+DSP-00200,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-10-23,36,17,0
+DSP-00201,MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,21,11,0
+DSP-00202,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-10-04,7,68,0
+DSP-00203,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0097,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-09-28,1,26,0
+DSP-00204,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0066,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-10-06,9,39,0
+DSP-00205,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0027,SKU-04,Losartan 50mg Tab,Maintenance,2026-10-07,10,24,0
+DSP-00206,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0076,SKU-05,Metformin 500mg Tab,Maintenance,2026-10-03,6,28,0
+DSP-00207,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,53,26,0
+DSP-00208,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-10-23,26,11,0
+DSP-00209,MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,11,7,0
+DSP-00210,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0040,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-11-02,26,37,0
+DSP-00211,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0041,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-10-20,13,21,0
+DSP-00212,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0098,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-10-12,5,27,0
+DSP-00213,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,81,11,0
+DSP-00214,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0068,SKU-05,Metformin 500mg Tab,Maintenance,2026-11-08,32,13,0
+DSP-00215,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,43,14,0
+DSP-00216,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-10-23,16,7,0
+DSP-00217,MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-08,1,4,0
+DSP-00218,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0040,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-11-02,16,213,0
+DSP-00219,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0041,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-10-20,3,109,0
+DSP-00220,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-12-14,58,146,0
+DSP-00221,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,71,82,0
+DSP-00222,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0068,SKU-05,Metformin 500mg Tab,Maintenance,2026-11-08,22,95,0
+DSP-00223,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,33,82,0
+DSP-00224,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-10-23,6,52,0
+DSP-00225,MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,BCH-0039,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-31,14,33,0
+DSP-00226,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0040,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-11-02,6,91,0
+DSP-00227,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0081,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-11-16,20,39,0
+DSP-00228,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-12-14,48,55,0
+DSP-00229,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,61,22,0
+DSP-00230,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0068,SKU-05,Metformin 500mg Tab,Maintenance,2026-11-08,12,26,0
+DSP-00231,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,23,35,0
+DSP-00232,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0030,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-11-15,19,22,0
+DSP-00233,MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,BCH-0039,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-10-31,4,14,0
+DSP-00234,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0016,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-11-16,10,38,0
+DSP-00235,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0081,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-11-16,10,29,0
+DSP-00236,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-12-14,38,35,0
+DSP-00237,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,51,9,0
+DSP-00238,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0068,SKU-05,Metformin 500mg Tab,Maintenance,2026-11-08,2,10,0
+DSP-00239,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,13,14,0
+DSP-00240,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0030,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-11-15,9,6,0
+DSP-00241,MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,BCH-0015,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-12-05,29,4,0
+DSP-00242,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0048,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-12-19,33,62,0
+DSP-00243,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0073,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-11-27,11,28,0
+DSP-00244,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-12-14,28,39,0
+DSP-00245,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,41,21,0
+DSP-00246,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0020,SKU-05,Metformin 500mg Tab,Maintenance,2026-11-24,8,25,0
+DSP-00247,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2026-11-19,3,24,0
+DSP-00248,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0054,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-11-22,6,12,0
+DSP-00249,MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,BCH-0015,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-12-05,19,8,0
+DSP-00250,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0048,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-12-19,23,209,0
+DSP-00251,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0073,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2026-11-27,1,103,0
+DSP-00252,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2026-12-14,18,87,52
+DSP-00253,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2027-01-26,61,52,0
+DSP-00254,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,31,76,0
+DSP-00255,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2027-03-11,105,89,0
+DSP-00256,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2027-01-15,50,80,0
+DSP-00257,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0102,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-12-31,35,39,0
+DSP-00258,MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,BCH-0015,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-12-05,9,24,0
+DSP-00259,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0048,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-12-19,13,89,0
+DSP-00260,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0009,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2027-01-03,28,50,0
+DSP-00261,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2027-01-26,51,64,0
+DSP-00262,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,21,33,0
+DSP-00263,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2027-03-11,95,38,0
+DSP-00264,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2027-01-15,40,34,0
+DSP-00265,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0102,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-12-31,25,23,0
+DSP-00266,MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,BCH-0007,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2026-12-13,7,14,0
+DSP-00267,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0048,SKU-01,Paracetamol 500mg Tab,Analgesic,2026-12-19,3,39,0
+DSP-00268,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0009,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2027-01-03,18,34,0
+DSP-00269,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2027-01-26,41,39,0
+DSP-00270,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,11,11,0
+DSP-00271,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2027-03-11,85,13,0
+DSP-00272,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2027-01-15,30,15,0
+DSP-00273,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0102,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-12-31,15,9,0
+DSP-00274,MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,BCH-0095,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2027-01-23,38,6,0
+DSP-00275,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0008,SKU-01,Paracetamol 500mg Tab,Analgesic,2027-01-13,18,42,0
+DSP-00276,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0009,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2027-01-03,8,22,0
+DSP-00277,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2027-01-26,31,29,0
+DSP-00278,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2026-12-27,1,12,0
+DSP-00279,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2027-03-11,75,14,0
+DSP-00280,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2027-01-15,20,16,0
+DSP-00281,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0102,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2026-12-31,5,7,0
+DSP-00282,MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,BCH-0095,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2027-01-23,28,4,0
+DSP-00283,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0008,SKU-01,Paracetamol 500mg Tab,Analgesic,2027-01-13,8,248,0
+DSP-00284,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0033,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2027-01-11,6,113,0
+DSP-00285,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2027-01-26,21,157,0
+DSP-00286,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0035,SKU-04,Losartan 50mg Tab,Maintenance,2027-02-19,45,68,0
+DSP-00287,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2027-03-11,65,79,0
+DSP-00288,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2027-01-15,10,95,0
+DSP-00289,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0118,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2027-02-05,31,65,0
+DSP-00290,MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,BCH-0095,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2027-01-23,18,41,0

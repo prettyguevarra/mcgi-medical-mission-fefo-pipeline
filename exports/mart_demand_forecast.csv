@@ -1,0 +1,289 @@
+mission_id,mission_date,location,deployment_type,registered_headcount,total_medical_consults,actual_dental_extractions,actual_cbg_screenings,drug_sku,drug_name,category,true_demand_units,actual_stockout_units,old_headcount_estimate_units,ie_service_mix_forecast_units
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-04,Losartan 50mg Tab,Maintenance,9,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-04,Losartan 50mg Tab,Maintenance,10,0,37,10.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-04,Losartan 50mg Tab,Maintenance,21,0,50,11.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-04,Losartan 50mg Tab,Maintenance,10,0,31,15.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-04,Losartan 50mg Tab,Maintenance,16,0,57,14.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-04,Losartan 50mg Tab,Maintenance,30,0,57,16.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-04,Losartan 50mg Tab,Maintenance,24,0,55,22.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-04,Losartan 50mg Tab,Maintenance,9,0,30,23.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-04,Losartan 50mg Tab,Maintenance,11,0,33,23.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-04,Losartan 50mg Tab,Maintenance,11,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-04,Losartan 50mg Tab,Maintenance,12,0,31,13.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-04,Losartan 50mg Tab,Maintenance,16,0,42,13.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-04,Losartan 50mg Tab,Maintenance,18,0,37,15.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-04,Losartan 50mg Tab,Maintenance,12,0,40,16.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-04,Losartan 50mg Tab,Maintenance,16,0,40,17.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-04,Losartan 50mg Tab,Maintenance,11,0,31,18.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-04,Losartan 50mg Tab,Maintenance,21,0,36,16.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-04,Losartan 50mg Tab,Maintenance,12,0,37,17.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-04,Losartan 50mg Tab,Maintenance,94,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-04,Losartan 50mg Tab,Maintenance,50,0,135,108.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-04,Losartan 50mg Tab,Maintenance,37,0,117,83.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-04,Losartan 50mg Tab,Maintenance,39,0,114,69.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-04,Losartan 50mg Tab,Maintenance,48,0,137,63.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-04,Losartan 50mg Tab,Maintenance,53,0,167,50.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-04,Losartan 50mg Tab,Maintenance,82,0,190,51.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-04,Losartan 50mg Tab,Maintenance,76,0,167,64.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-04,Losartan 50mg Tab,Maintenance,68,0,201,74.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-06,Cetirizine 10mg Tab,Antihistamine,32,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-06,Cetirizine 10mg Tab,Antihistamine,31,0,69,37.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-06,Cetirizine 10mg Tab,Antihistamine,44,0,69,36.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-06,Cetirizine 10mg Tab,Antihistamine,30,0,48,41.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-06,Cetirizine 10mg Tab,Antihistamine,23,0,51,39.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-06,Cetirizine 10mg Tab,Antihistamine,31,0,64,37.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-06,Cetirizine 10mg Tab,Antihistamine,31,0,71,37.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-06,Cetirizine 10mg Tab,Antihistamine,35,0,83,33.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-06,Cetirizine 10mg Tab,Antihistamine,34,0,72,35.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,6,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,7,0,37,7.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,8,0,50,7.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,5,0,31,8.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,9,0,57,7.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,11,0,57,8.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,7,0,55,9.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,4,0,30,9.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,6,0,33,9.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,4,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,7,0,31,5.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,6,0,42,6.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,7,0,37,7.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,5,0,40,7.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,8,0,40,7.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,4,0,31,7.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,8,0,36,7.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,4,0,37,7.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-03,Amoxicillin 500mg Cap,Antibiotic,54,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-03,Amoxicillin 500mg Cap,Antibiotic,61,0,69,62.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-03,Amoxicillin 500mg Cap,Antibiotic,80,0,69,66.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-03,Amoxicillin 500mg Cap,Antibiotic,79,0,48,75.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-03,Amoxicillin 500mg Cap,Antibiotic,46,0,51,79.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-03,Amoxicillin 500mg Cap,Antibiotic,55,0,64,76.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-03,Amoxicillin 500mg Cap,Antibiotic,54,0,71,75.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-03,Amoxicillin 500mg Cap,Antibiotic,55,0,83,67.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-03,Amoxicillin 500mg Cap,Antibiotic,64,0,72,60.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,36,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,20,0,135,41.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,14,0,117,32.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,18,0,114,27.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,20,0,137,25.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,26,0,167,21.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,33,0,190,22.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,24,0,167,28.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,41,0,201,30.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-03,Amoxicillin 500mg Cap,Antibiotic,192,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-03,Amoxicillin 500mg Cap,Antibiotic,144,0,135,221.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-03,Amoxicillin 500mg Cap,Antibiotic,125,0,117,193.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-03,Amoxicillin 500mg Cap,Antibiotic,177,42,114,177.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-03,Amoxicillin 500mg Cap,Antibiotic,127,0,137,183.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-03,Amoxicillin 500mg Cap,Antibiotic,151,0,167,165.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-03,Amoxicillin 500mg Cap,Antibiotic,146,0,190,167.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-03,Amoxicillin 500mg Cap,Antibiotic,191,52,167,173.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-03,Amoxicillin 500mg Cap,Antibiotic,157,0,201,177.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-06,Cetirizine 10mg Tab,Antihistamine,16,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-06,Cetirizine 10mg Tab,Antihistamine,17,0,37,18.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-06,Cetirizine 10mg Tab,Antihistamine,23,0,50,19.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-06,Cetirizine 10mg Tab,Antihistamine,14,0,31,21.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-06,Cetirizine 10mg Tab,Antihistamine,26,0,57,20.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-06,Cetirizine 10mg Tab,Antihistamine,33,0,57,23.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-06,Cetirizine 10mg Tab,Antihistamine,26,0,55,28.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-06,Cetirizine 10mg Tab,Antihistamine,14,0,30,28.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-06,Cetirizine 10mg Tab,Antihistamine,15,0,33,28.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-06,Cetirizine 10mg Tab,Antihistamine,15,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-06,Cetirizine 10mg Tab,Antihistamine,19,0,31,17.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-06,Cetirizine 10mg Tab,Antihistamine,20,0,42,20.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-06,Cetirizine 10mg Tab,Antihistamine,22,0,37,21.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-06,Cetirizine 10mg Tab,Antihistamine,19,0,40,22.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-06,Cetirizine 10mg Tab,Antihistamine,24,0,40,23.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-06,Cetirizine 10mg Tab,Antihistamine,14,0,31,24.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-06,Cetirizine 10mg Tab,Antihistamine,24,0,36,23.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-06,Cetirizine 10mg Tab,Antihistamine,16,0,37,23.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,11,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,12,0,69,13.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,15,0,69,13.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,11,0,48,15.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,8,0,51,14.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,10,0,64,13.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,11,0,71,13.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,14,0,83,12.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,14,0,72,12.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-03,Amoxicillin 500mg Cap,Antibiotic,37,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-03,Amoxicillin 500mg Cap,Antibiotic,35,0,37,43.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-03,Amoxicillin 500mg Cap,Antibiotic,44,0,50,41.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-03,Amoxicillin 500mg Cap,Antibiotic,37,0,31,44.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-03,Amoxicillin 500mg Cap,Antibiotic,42,0,57,44.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-03,Amoxicillin 500mg Cap,Antibiotic,56,0,57,45.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-03,Amoxicillin 500mg Cap,Antibiotic,39,0,55,51.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-03,Amoxicillin 500mg Cap,Antibiotic,35,0,30,50.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-03,Amoxicillin 500mg Cap,Antibiotic,39,0,33,49.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-03,Amoxicillin 500mg Cap,Antibiotic,24,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-03,Amoxicillin 500mg Cap,Antibiotic,39,0,31,28.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-03,Amoxicillin 500mg Cap,Antibiotic,29,0,42,36.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-03,Amoxicillin 500mg Cap,Antibiotic,38,0,37,35.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-03,Amoxicillin 500mg Cap,Antibiotic,27,0,40,37.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-03,Amoxicillin 500mg Cap,Antibiotic,40,0,40,38.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-03,Amoxicillin 500mg Cap,Antibiotic,27,0,31,39.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-03,Amoxicillin 500mg Cap,Antibiotic,39,0,36,38.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-03,Amoxicillin 500mg Cap,Antibiotic,29,0,37,38.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-06,Cetirizine 10mg Tab,Antihistamine,117,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-06,Cetirizine 10mg Tab,Antihistamine,64,0,135,135.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-06,Cetirizine 10mg Tab,Antihistamine,52,0,117,104.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-06,Cetirizine 10mg Tab,Antihistamine,49,0,114,89.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-06,Cetirizine 10mg Tab,Antihistamine,65,0,137,81.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-06,Cetirizine 10mg Tab,Antihistamine,74,0,167,66.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-06,Cetirizine 10mg Tab,Antihistamine,82,0,190,69.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-06,Cetirizine 10mg Tab,Antihistamine,80,0,167,78.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-06,Cetirizine 10mg Tab,Antihistamine,95,0,201,87.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-04,Losartan 50mg Tab,Maintenance,19,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-04,Losartan 50mg Tab,Maintenance,23,0,69,22.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-04,Losartan 50mg Tab,Maintenance,42,0,69,24.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-04,Losartan 50mg Tab,Maintenance,27,0,48,32.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-04,Losartan 50mg Tab,Maintenance,13,0,51,32.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-04,Losartan 50mg Tab,Maintenance,22,0,64,30.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-04,Losartan 50mg Tab,Maintenance,21,0,71,30.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-04,Losartan 50mg Tab,Maintenance,22,0,83,24.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-04,Losartan 50mg Tab,Maintenance,33,0,72,22.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-05,Metformin 500mg Tab,Maintenance,110,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-05,Metformin 500mg Tab,Maintenance,58,0,135,126.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-05,Metformin 500mg Tab,Maintenance,43,0,117,97.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-05,Metformin 500mg Tab,Maintenance,46,0,114,81.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-05,Metformin 500mg Tab,Maintenance,56,0,137,74.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-05,Metformin 500mg Tab,Maintenance,62,0,167,58.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-05,Metformin 500mg Tab,Maintenance,95,0,190,60.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-05,Metformin 500mg Tab,Maintenance,89,0,167,74.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-05,Metformin 500mg Tab,Maintenance,79,0,201,87.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,9,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,11,0,37,10.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,12,0,50,12.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,8,0,31,12.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,14,0,57,12.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,17,0,57,13.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,11,0,55,15.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,6,0,30,14.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,9,0,33,14.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,6,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,11,0,31,7.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,10,0,42,10.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,11,0,37,10.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,8,0,40,11.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,12,0,40,12.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,7,0,31,12.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,12,0,36,11.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,7,0,37,11.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-01,Paracetamol 500mg Tab,Analgesic,305,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-01,Paracetamol 500mg Tab,Analgesic,167,0,135,351.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-01,Paracetamol 500mg Tab,Analgesic,137,0,117,271.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-01,Paracetamol 500mg Tab,Analgesic,127,0,114,233.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-01,Paracetamol 500mg Tab,Analgesic,170,0,137,212.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-01,Paracetamol 500mg Tab,Analgesic,193,0,167,173.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-01,Paracetamol 500mg Tab,Analgesic,213,0,190,180.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-01,Paracetamol 500mg Tab,Analgesic,209,0,167,202.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-01,Paracetamol 500mg Tab,Analgesic,248,0,201,226.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,39,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,48,0,69,45.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,61,0,69,50.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,68,0,48,57.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,36,0,51,62.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,40,0,64,61.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,39,0,71,59.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,39,0,83,53.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,50,0,72,44.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-01,Paracetamol 500mg Tab,Analgesic,43,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-01,Paracetamol 500mg Tab,Analgesic,46,0,37,49.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-01,Paracetamol 500mg Tab,Analgesic,61,0,50,51.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-01,Paracetamol 500mg Tab,Analgesic,37,0,31,57.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-01,Paracetamol 500mg Tab,Analgesic,68,0,57,54.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-01,Paracetamol 500mg Tab,Analgesic,87,0,57,61.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-01,Paracetamol 500mg Tab,Analgesic,68,0,55,73.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-01,Paracetamol 500mg Tab,Analgesic,38,0,30,75.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-01,Paracetamol 500mg Tab,Analgesic,39,0,33,75.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-01,Paracetamol 500mg Tab,Analgesic,39,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-01,Paracetamol 500mg Tab,Analgesic,50,0,31,45.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-01,Paracetamol 500mg Tab,Analgesic,53,0,42,51.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-01,Paracetamol 500mg Tab,Analgesic,57,0,37,54.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-01,Paracetamol 500mg Tab,Analgesic,50,0,40,57.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-01,Paracetamol 500mg Tab,Analgesic,63,0,40,60.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-01,Paracetamol 500mg Tab,Analgesic,37,0,31,64.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-01,Paracetamol 500mg Tab,Analgesic,62,0,36,60.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-01,Paracetamol 500mg Tab,Analgesic,42,0,37,61.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-05,Metformin 500mg Tab,Maintenance,10,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-05,Metformin 500mg Tab,Maintenance,12,0,37,12.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-05,Metformin 500mg Tab,Maintenance,24,0,50,13.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-05,Metformin 500mg Tab,Maintenance,12,0,31,18.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-05,Metformin 500mg Tab,Maintenance,18,0,57,17.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-05,Metformin 500mg Tab,Maintenance,35,0,57,19.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-05,Metformin 500mg Tab,Maintenance,28,0,55,26.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-05,Metformin 500mg Tab,Maintenance,10,0,30,27.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-05,Metformin 500mg Tab,Maintenance,13,0,33,26.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-05,Metformin 500mg Tab,Maintenance,13,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-05,Metformin 500mg Tab,Maintenance,14,0,31,15.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-05,Metformin 500mg Tab,Maintenance,18,0,42,16.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-05,Metformin 500mg Tab,Maintenance,21,0,37,17.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-05,Metformin 500mg Tab,Maintenance,14,0,40,19.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-05,Metformin 500mg Tab,Maintenance,18,0,40,19.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-05,Metformin 500mg Tab,Maintenance,13,0,31,20.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-05,Metformin 500mg Tab,Maintenance,25,0,36,19.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-05,Metformin 500mg Tab,Maintenance,14,0,37,20.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,57,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,32,0,135,66.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,23,0,117,51.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,29,0,114,43.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,32,0,137,41.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,42,0,167,33.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,52,0,190,36.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,39,0,167,45.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,65,0,201,47.0
+MSN-002,2026-01-30,Ilagan_Isabela,Mobile_Clinic_3Day,88,79,37,15,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,31,0,40,
+MSN-006,2026-03-11,Limay_Bataan,Mobile_Clinic_3Day,82,85,33,18,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,28,0,37,36.0
+MSN-010,2026-04-20,Lupon_Davao,Mobile_Clinic_3Day,112,110,40,35,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,34,0,50,34.0
+MSN-014,2026-05-30,Ilagan_Isabela,Mobile_Clinic_3Day,69,68,39,18,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,33,0,31,36.0
+MSN-018,2026-07-09,Limay_Bataan,Mobile_Clinic_3Day,127,123,36,27,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,30,0,57,36.0
+MSN-022,2026-08-18,Lupon_Davao,Mobile_Clinic_3Day,126,156,49,51,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,41,0,57,36.0
+MSN-026,2026-09-27,Ilagan_Isabela,Mobile_Clinic_3Day,123,119,31,40,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,26,0,55,40.0
+MSN-030,2026-11-06,Limay_Bataan,Mobile_Clinic_3Day,67,67,35,15,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,29,0,30,37.0
+MSN-034,2026-12-16,Lupon_Davao,Mobile_Clinic_3Day,73,73,40,19,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,34,0,33,36.0
+MSN-003,2026-02-09,Dumaguete_City,Rolling_Barangay_Wave,70,69,20,19,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,17,0,32,
+MSN-007,2026-03-21,Maconacon_Isabela,Rolling_Barangay_Wave,69,92,37,20,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,31,0,31,20.0
+MSN-011,2026-04-30,Angeles_Pampanga,Rolling_Barangay_Wave,94,96,23,27,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,19,0,42,28.0
+MSN-015,2026-06-09,Dumaguete_City,Rolling_Barangay_Wave,82,103,34,30,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,28,0,37,26.0
+MSN-019,2026-07-19,Maconacon_Isabela,Rolling_Barangay_Wave,88,89,21,21,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,17,0,40,27.0
+MSN-023,2026-08-28,Angeles_Pampanga,Rolling_Barangay_Wave,88,114,35,27,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,29,0,40,27.0
+MSN-027,2026-10-07,Dumaguete_City,Rolling_Barangay_Wave,68,66,25,19,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,21,0,31,27.0
+MSN-031,2026-11-16,Maconacon_Isabela,Rolling_Barangay_Wave,81,112,34,36,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,28,0,36,27.0
+MSN-035,2026-12-26,Angeles_Pampanga,Rolling_Barangay_Wave,82,74,26,21,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,22,0,37,27.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-01,Paracetamol 500mg Tab,Analgesic,83,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-01,Paracetamol 500mg Tab,Analgesic,80,0,69,95.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-01,Paracetamol 500mg Tab,Analgesic,116,0,69,94.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-01,Paracetamol 500mg Tab,Analgesic,79,0,48,107.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-01,Paracetamol 500mg Tab,Analgesic,61,0,51,103.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-01,Paracetamol 500mg Tab,Analgesic,82,0,64,97.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-01,Paracetamol 500mg Tab,Analgesic,81,0,71,97.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-01,Paracetamol 500mg Tab,Analgesic,91,0,83,87.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-01,Paracetamol 500mg Tab,Analgesic,89,0,72,91.0
+MSN-004,2026-02-19,Agno_Pangasinan,Mega_Mission,389,542,163,158,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,138,0,175,
+MSN-008,2026-03-31,Cabuyao_Laguna,Mega_Mission,300,299,141,84,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,119,0,135,159.0
+MSN-012,2026-05-10,Dasmarinas_Cavite,Mega_Mission,260,240,125,62,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,106,0,117,148.0
+MSN-016,2026-06-19,Agno_Pangasinan,Mega_Mission,254,233,141,66,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,119,0,114,139.0
+MSN-020,2026-07-29,Cabuyao_Laguna,Mega_Mission,305,303,117,81,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,99,0,137,139.0
+MSN-024,2026-09-07,Dasmarinas_Cavite,Mega_Mission,371,351,143,89,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,121,0,167,127.0
+MSN-028,2026-10-17,Agno_Pangasinan,Mega_Mission,422,395,129,137,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,109,0,190,128.0
+MSN-032,2026-11-26,Cabuyao_Laguna,Mega_Mission,370,371,122,128,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,103,0,167,129.0
+MSN-036,2027-01-05,Dasmarinas_Cavite,Mega_Mission,446,464,133,114,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,113,0,201,124.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,18,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,20,0,69,21.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,24,0,69,22.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,18,0,48,24.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,12,0,51,23.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,16,0,64,21.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,17,0,71,20.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,22,0,83,18.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,23,0,72,19.0
+MSN-001,2026-01-20,Marikina_City,Municipal_Outreach,151,152,47,33,SKU-05,Metformin 500mg Tab,Maintenance,23,0,68,
+MSN-005,2026-03-01,Pasig_Mobile,Municipal_Outreach,154,149,57,39,SKU-05,Metformin 500mg Tab,Maintenance,27,0,69,26.0
+MSN-009,2026-04-10,Cagayan_de_Oro,Municipal_Outreach,153,209,72,70,SKU-05,Metformin 500mg Tab,Maintenance,49,0,69,29.0
+MSN-013,2026-05-20,Marikina_City,Municipal_Outreach,107,145,81,45,SKU-05,Metformin 500mg Tab,Maintenance,31,0,48,38.0
+MSN-017,2026-06-29,Pasig_Mobile,Municipal_Outreach,113,110,43,23,SKU-05,Metformin 500mg Tab,Maintenance,16,0,51,37.0
+MSN-021,2026-08-08,Cagayan_de_Oro,Municipal_Outreach,143,147,48,37,SKU-05,Metformin 500mg Tab,Maintenance,25,0,64,35.0
+MSN-025,2026-09-17,Marikina_City,Municipal_Outreach,157,147,47,35,SKU-05,Metformin 500mg Tab,Maintenance,24,0,71,35.0
+MSN-029,2026-10-27,Pasig_Mobile,Municipal_Outreach,185,169,46,38,SKU-05,Metformin 500mg Tab,Maintenance,26,0,83,28.0
+MSN-033,2026-12-06,Cagayan_de_Oro,Municipal_Outreach,159,166,59,55,SKU-05,Metformin 500mg Tab,Maintenance,38,0,72,26.0

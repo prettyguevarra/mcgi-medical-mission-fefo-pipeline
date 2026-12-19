@@ -1,0 +1,121 @@
+batch_id,drug_sku,drug_name,category,received_date,expiration_date,qty_received_units
+BCH-0001,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-10-22,2026-09-14,980
+BCH-0002,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-24,2026-01-06,576
+BCH-0003,SKU-04,Losartan 50mg Tab,Maintenance,2025-11-09,2027-03-27,691
+BCH-0004,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-20,2026-08-24,332
+BCH-0005,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-09,2025-12-27,769
+BCH-0006,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-12-05,2026-05-11,529
+BCH-0007,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-06,2026-12-13,326
+BCH-0008,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-12-06,2027-01-13,1178
+BCH-0009,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-10-24,2027-01-03,1115
+BCH-0010,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-08,2026-10-15,348
+BCH-0011,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-10,2026-09-13,776
+BCH-0012,SKU-05,Metformin 500mg Tab,Maintenance,2025-11-11,2026-06-17,1191
+BCH-0013,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-20,2027-01-15,480
+BCH-0014,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-10-28,2026-09-03,552
+BCH-0015,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-25,2026-12-05,622
+BCH-0016,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-12-09,2026-11-16,865
+BCH-0017,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-10-30,2026-08-19,1091
+BCH-0018,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-25,2026-08-22,938
+BCH-0019,SKU-04,Losartan 50mg Tab,Maintenance,2025-11-30,2026-12-27,403
+BCH-0020,SKU-05,Metformin 500mg Tab,Maintenance,2025-11-24,2026-11-24,475
+BCH-0021,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-18,2026-11-19,837
+BCH-0022,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-11-07,2026-03-19,1127
+BCH-0023,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-12-20,2026-10-08,319
+BCH-0024,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-10-23,2025-12-05,699
+BCH-0025,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-13,2026-09-01,391
+BCH-0026,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-10-22,2027-01-26,350
+BCH-0027,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-02,2026-10-07,424
+BCH-0028,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-05,2027-03-11,604
+BCH-0029,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-05,2025-12-19,353
+BCH-0030,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-10-28,2026-11-15,352
+BCH-0031,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-10-28,2026-03-01,402
+BCH-0032,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-10-20,2027-02-23,649
+BCH-0033,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-11-10,2027-01-11,955
+BCH-0034,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-14,2026-07-27,969
+BCH-0035,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-08,2027-02-19,1086
+BCH-0036,SKU-05,Metformin 500mg Tab,Maintenance,2025-10-30,2025-12-03,773
+BCH-0037,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-10-26,2027-03-22,940
+BCH-0038,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-10-30,2026-10-23,1101
+BCH-0039,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-09,2026-10-31,1184
+BCH-0040,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-12-26,2026-11-02,746
+BCH-0041,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-10-19,2026-10-20,375
+BCH-0042,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-01,2026-06-24,996
+BCH-0043,SKU-04,Losartan 50mg Tab,Maintenance,2025-11-28,2026-01-01,346
+BCH-0044,SKU-05,Metformin 500mg Tab,Maintenance,2025-10-26,2026-09-14,517
+BCH-0045,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-09,2026-06-16,588
+BCH-0046,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-12-04,2026-01-24,1136
+BCH-0047,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-23,2027-04-20,1061
+BCH-0048,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-12-08,2026-12-19,624
+BCH-0049,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-23,2027-03-23,1058
+BCH-0050,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-25,2026-02-19,1151
+BCH-0051,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-03,2026-09-11,679
+BCH-0052,SKU-05,Metformin 500mg Tab,Maintenance,2025-11-24,2026-09-18,726
+BCH-0053,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-12-15,2027-06-04,467
+BCH-0054,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-10-14,2026-11-22,696
+BCH-0055,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-12-15,2026-01-15,552
+BCH-0056,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-11-22,2026-06-19,1075
+BCH-0057,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-01,2027-05-22,414
+BCH-0058,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-20,2026-02-08,925
+BCH-0059,SKU-04,Losartan 50mg Tab,Maintenance,2025-10-13,2027-04-05,1028
+BCH-0060,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-06,2026-09-15,693
+BCH-0061,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-10-15,2026-09-26,988
+BCH-0062,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-11-21,2026-06-24,963
+BCH-0063,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-12-04,2026-05-09,1079
+BCH-0064,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-11-02,2026-10-04,1166
+BCH-0065,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-11-27,2026-05-27,895
+BCH-0066,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-14,2026-10-06,911
+BCH-0067,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-15,2027-05-21,375
+BCH-0068,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-18,2026-11-08,1034
+BCH-0069,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-05,2027-03-06,443
+BCH-0070,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-10-19,2026-03-12,1190
+BCH-0071,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-04,2026-04-29,338
+BCH-0072,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-11-04,2027-04-05,522
+BCH-0073,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-22,2026-11-27,534
+BCH-0074,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-10-13,2025-11-23,308
+BCH-0075,SKU-04,Losartan 50mg Tab,Maintenance,2025-10-14,2027-03-18,552
+BCH-0076,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-20,2026-10-03,469
+BCH-0077,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-12-18,2026-08-16,493
+BCH-0078,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-12-22,2027-03-25,947
+BCH-0079,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-10-23,2026-07-14,810
+BCH-0080,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-10-17,2026-06-25,1103
+BCH-0081,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-10-18,2026-11-16,744
+BCH-0082,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-03,2026-09-20,1157
+BCH-0083,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-08,2026-01-09,472
+BCH-0084,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-14,2026-08-16,357
+BCH-0085,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-12-07,2026-02-03,1194
+BCH-0086,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-11-18,2027-02-28,489
+BCH-0087,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-10-25,2027-04-06,1123
+BCH-0088,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-11-24,2026-08-04,357
+BCH-0089,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-11-13,2026-09-01,1128
+BCH-0090,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-10,2027-03-18,512
+BCH-0091,SKU-04,Losartan 50mg Tab,Maintenance,2025-10-13,2026-07-23,526
+BCH-0092,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-08,2027-05-13,346
+BCH-0093,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-08,2027-04-26,812
+BCH-0094,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-11-03,2026-07-24,770
+BCH-0095,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-10-31,2027-01-23,1035
+BCH-0096,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-12-11,2027-05-22,967
+BCH-0097,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-19,2026-09-28,389
+BCH-0098,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-12-19,2026-10-12,839
+BCH-0099,SKU-04,Losartan 50mg Tab,Maintenance,2025-11-16,2027-04-30,801
+BCH-0100,SKU-05,Metformin 500mg Tab,Maintenance,2025-10-25,2027-04-14,1023
+BCH-0101,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-11-28,2026-05-01,552
+BCH-0102,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-12-21,2026-12-31,1008
+BCH-0103,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-11-10,2026-03-19,1123
+BCH-0104,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-11-27,2027-03-26,304
+BCH-0105,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-11-24,2026-08-16,523
+BCH-0106,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-08,2026-12-14,362
+BCH-0107,SKU-04,Losartan 50mg Tab,Maintenance,2025-10-29,2027-04-18,909
+BCH-0108,SKU-05,Metformin 500mg Tab,Maintenance,2025-12-26,2026-02-16,817
+BCH-0109,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-10-19,2027-02-08,1070
+BCH-0110,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-11-04,2026-04-25,976
+BCH-0111,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-10-14,2026-07-05,384
+BCH-0112,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-10-15,2026-04-03,984
+BCH-0113,SKU-02,Mefenamic Acid 500mg Cap,Analgesic,2025-12-23,2027-04-25,787
+BCH-0114,SKU-03,Amoxicillin 500mg Cap,Antibiotic,2025-11-25,2026-01-01,850
+BCH-0115,SKU-04,Losartan 50mg Tab,Maintenance,2025-12-01,2026-07-26,1070
+BCH-0116,SKU-05,Metformin 500mg Tab,Maintenance,2025-11-07,2026-04-29,535
+BCH-0117,SKU-06,Cetirizine 10mg Tab,Antihistamine,2025-12-22,2026-02-16,1124
+BCH-0118,SKU-07,Paracetamol 250mg/5mL Susp,Pediatric_Susp,2025-12-10,2027-02-05,506
+BCH-0119,SKU-08,Amoxicillin 250mg/5mL Susp,Pediatric_Susp,2025-12-13,2026-07-23,721
+BCH-0120,SKU-01,Paracetamol 500mg Tab,Analgesic,2025-10-24,2025-11-28,605
