@@ -2,7 +2,7 @@
 
 
 ## Live Interactive Dashboard
-[View the FEFO Inventory Optimization Dashboard on Looker Studio](https://google.com)
+[View the FEFO Inventory Optimization Dashboard on Looker Studio](https://datastudio.google.com/reporting/0ffe93d0-7880-4514-807a-e81e189a3f3c)
 # Medical Mission Patient Demand Forecasting & FEFO Pharmaceutical Logistics
 
 An end-to-end **Healthcare & Pharmaceutical Supply Chain Analytics Engineering pipeline** (`Python → DuckDB → dbt → Looker Studio`) designed to replace flat headcount stock guesses with **service-mix SKU demand forecasting** and **First-Expired, First-Out (FEFO)** batch allocation.
