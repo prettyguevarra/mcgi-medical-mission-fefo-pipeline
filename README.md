@@ -1,4 +1,6 @@
-<img width="474" height="483" alt="image" src="https://github.com/user-attachments/assets/13b88c15-c720-40ad-9f17-5b6134e7e0da" />
+<img width="1906" height="790" alt="Screenshot (1829)" src="https://github.com/user-attachments/assets/2a202e1d-ee17-440b-97f0-31dc1c1dec21" />
+
+
 ## Live Interactive Dashboard
 [View the FEFO Inventory Optimization Dashboard on Looker Studio](https://google.com)
 # Medical Mission Patient Demand Forecasting & FEFO Pharmaceutical Logistics
